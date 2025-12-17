@@ -1,5 +1,7 @@
-streamlit>=1.31
+streamlit
 pandas
 numpy
 plotly
 openpyxl
+supabase
+python-dateutil
